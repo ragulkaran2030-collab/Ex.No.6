@@ -2,10 +2,12 @@
 
 # Date:8-12-2026
 # Register no:212225040171
-1. AIM
+# AIM
+
 To write and implement programs using multiple AI tools, identify and debug errors, optimize code, analyse time and space complexity, generate unit tests, and compare manual programming with AI-assisted programming.
 
-2. AI TOOLS REQUIRED
+# AI TOOLS REQUIRED
+
 ChatGPT – Code generation, debugging, and explanation.
 Google Gemini – Alternative code generation and code review.
 Python 3 – Program execution and testing.
