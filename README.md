@@ -2,31 +2,86 @@
 
 # Date:8-12-2026
 # Register no:212225040171
-# Aim: Write and implement Python code that integrates with multiple AI tools to automate the task of interacting with APIs, comparing outputs, and generating actionable insights with Multiple AI Tools
 
-#AI Tools Required:
+1. AIM
 
-# Explanation:
-Experiment the persona pattern as a programmer for any specific applications related with your interesting area. 
-Generate the outoput using more than one AI tool and based on the code generation analyse and discussing that. 
-Learnerss generate
+To write and implement programs using multiple AI tools, identify and debug errors, optimize code, analyse time and space complexity, generate unit tests, and compare manual programming with AI-assisted programming.
 
-Python
-C
-Java
-using AI.
+2. AI TOOLS REQUIRED
+ChatGPT – Code generation, debugging, and explanation.
+Google Gemini – Alternative code generation and code review.
+Python 3 – Program execution and testing.
+C Compiler – Compilation and execution of C programs.
+Java Compiler – Compilation and execution of Java programs.
+3. EXPLANATION
 
-Then
+AI-assisted programming uses artificial intelligence tools to generate, analyse, debug, and optimize source code. In this experiment, the same programming problem is solved using Python, C, and Java.
 
-identify bugs
-optimise code
-explain complexity
-generate unit tests
-Finally compare manual coding versus AI-assisted coding. 
-Deliverable
+AI-generated solutions are compared based on correctness, code quality, efficiency, and maintainability.
 
-Code quality analysis.
-# Conclusion:
+Selected Application: Find the largest digit in a given positive integer.
+
+4. PROBLEM STATEMENT
+
+Write a program to find the largest digit in a given integer. Generate implementations in Python, C, and Java using AI tools, test the programs, identify possible bugs, optimize the code, and compare their performance and quality.
+
+Sample Input:
+
+text
+987465
+
+
+Expected Output:
+
+text
+The largest digit is 9
+
+5. PROCEDURE
+Select the programming problem.
+Enter a role-based programming prompt into ChatGPT.
+Generate the solution in Python, C, and Java.
+Review the code using Google Gemini or another AI tool.
+Identify potential bugs and correct them.
+Optimize the code and analyse time and space complexity.
+Generate unit test cases and execute them.
+Compare manual coding and AI-assisted coding.
+Record the observations and conclusion.
+6. PROMPT USED
+
+Act as an experienced software programmer and debugging engineer. Write a program to find the largest digit in a given positive integer using Python, C, and Java.
+
+For each language:
+
+Generate correct and readable code.
+Identify possible bugs and edge cases.
+Optimize the implementation.
+Explain time and space complexity.
+Generate at least five test cases with expected outputs.
+Compare the solutions based on correctness, efficiency, readability, and maintainability.
+
+Do not invent test execution results. Explain the expected results and mention any assumptions.
+
+7. PROGRAM IMPLEMENTATION
+A. PYTHON PROGRAM
+python
+def largest_digit(n):
+    n = abs(n)
+    largest = 0
+
+    while n > 0:
+        digit = n % 10
+
+        if digit > largest:
+            largest = digit
+
+        n //= 10
+
+    return largest
+
+
+num = int(input())
+print("The largest digit is", largest_digit(num))
+
 
 
 # Result: The corresponding Prompt is executed successfully.
