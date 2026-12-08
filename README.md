@@ -73,7 +73,7 @@ results and mention any assumptions.
 
 A. Python Program
 
-python
+```
 def largest_digit(n):
     n = abs(n)
     largest = 0
@@ -91,15 +91,14 @@ def largest_digit(n):
 
 num = int(input())
 print("The largest digit is", largest_digit(num))
+```
 Sample Output:
-
-
-text
+```
 987465
 The largest digit is 9
+```
 B. C Program
-
-c
+```
 #include <stdio.h>
 
 int main(void) {
@@ -124,17 +123,16 @@ int main(void) {
 
     return 0;
 }
+```
 Sample Output:
-
-
-text
+```
 987465
 The largest digit is 9
+```
 Note: This basic C implementation assumes the input is within a range that can be safely negated by long long. The minimum representable long long value requires special handling.
 
 C. Java Program
-
-java
+```
 import java.util.Scanner;
 
 public class Main {
@@ -160,19 +158,16 @@ public class Main {
         sc.close();
     }
 }
+```
 Sample Output:
-
-
-text
+```
 987465
 The largest digit is 9
-
+```
 # BUG IDENTIFICATION AND DEBUGGING
 
 Consider the following incorrect Python code:
-
-
-python
+```
 n = 987465
 largest = 0
 
@@ -182,16 +177,17 @@ while n > 0:
     n //= 10
 
 print(largest)
+```
 Bug:
 
 The statement largest = digit replaces the current largest digit during every iteration instead of comparing the digits.
 
 Corrected Statement:
-
-
+```
 python
 if digit > largest:
     largest = digit
+```
 The corrected program compares each digit with the largest digit found so far.
 
 For the input 987465, the correct output is 9.
