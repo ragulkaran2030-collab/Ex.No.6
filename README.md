@@ -238,13 +238,15 @@ This is a qualitative comparison of the tools' capabilities, not a measured head
 
 # MANUAL CODING VS AI-ASSISTED CODING
 
-Factor	Manual Coding	AI-Assisted Coding
-Coding Speed	Depends on experience	Often faster for routine tasks
-Debugging	Requires manual investigation	AI can suggest likely errors
-Learning	Builds independent problem-solving skills	Provides explanations and examples
-Accuracy	Depends on programmer skill	Requires independent verification
-Code Optimization	Requires algorithm knowledge	Can suggest optimization ideas
-Testing	Tests must be designed manually	Can generate test cases quickly
+
+| Factor | Manual Coding | AI-Assisted Coding |
+|---|---|---|
+| Coding Speed | Depends on experience | Often faster for routine tasks |
+| Debugging | Requires manual investigation | AI can suggest likely errors |
+| Learning | Builds independent problem-solving skills | Provides explanations and examples |
+| Accuracy | Depends on programmer skill | Requires independent verification |
+| Code Optimization | Requires algorithm knowledge | Can suggest optimization ideas |
+| Testing | Tests must be designed manually | Can generate test cases quickly |
 
 # CODE QUALITY ANALYSIS
 The three implementations use simple loops, clear variable names, and constant auxiliary space. Their basic algorithm is efficient for finding the largest digit.
