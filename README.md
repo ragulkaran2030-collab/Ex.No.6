@@ -197,18 +197,21 @@ Other potential issues include handling zero, negative inputs, invalid input, an
 # CODE OPTIMIZATION
 The optimized approach processes each digit once using the modulo and integer division operators.
 
-% 10 extracts the last digit.
-// 10 in Python, or integer division in C and Java, removes the last digit.
-A comparison updates the maximum digit.
+1) % 10 extracts the last digit.
+2) // 10 in Python, or integer division in C and Java, removes the last digit.
+3) A comparison updates the maximum digit.
 This approach avoids converting the number into a string or storing digits in an array.
-10. TIME AND SPACE COMPLEXITY
+
+# TIME AND SPACE COMPLEXITY
 Let d represent the number of digits in the input integer.
 
+| Language | Time Complexity | Auxiliary Space |
+|---|---|---|
+| Python | O(d) | O(1) |
+| C | O(d) | O(1) |
+| Java | O(d) | O(1) |
 
-Language	Time Complexity	Auxiliary Space
-Python	O(d)	O(1)
-C	O(d)	O(1)
-Java	O(d)	O(1)
+
 All three implementations process each digit once and use a constant number of variables.
 
 # UNIT TESTING
