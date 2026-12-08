@@ -15,9 +15,9 @@ C Compiler – Compilation and execution of C programs.
 Java Compiler – Compilation and execution of Java programs.
 3. EXPLANATION
 
-AI-assisted programming uses artificial intelligence tools to generate, analyse, debug, and optimize source code. In this experiment, the same programming problem is solved using Python, C, and Java.
+AI-assisted programming uses artificial intelligence tools to generate, analyse, debug, and optimize source code.
 
-AI-generated solutions are compared based on correctness, code quality, efficiency, and maintainability.
+In this experiment, the same programming problem is solved using Python, C, and Java. AI-generated solutions are compared based on correctness, code quality, efficiency, and maintainability.
 
 Selected Application: Find the largest digit in a given positive integer.
 
@@ -47,22 +47,26 @@ Generate unit test cases and execute them.
 Compare manual coding and AI-assisted coding.
 Record the observations and conclusion.
 6. PROMPT USED
-
-Act as an experienced software programmer and debugging engineer. Write a program to find the largest digit in a given positive integer using Python, C, and Java.
+text
+Act as an experienced software programmer and debugging engineer.
+Write a program to find the largest digit in a given positive integer
+using Python, C, and Java.
 
 For each language:
 
-Generate correct and readable code.
-Identify possible bugs and edge cases.
-Optimize the implementation.
-Explain time and space complexity.
-Generate at least five test cases with expected outputs.
-Compare the solutions based on correctness, efficiency, readability, and maintainability.
+1. Generate correct and readable code.
+2. Identify possible bugs and edge cases.
+3. Optimize the implementation.
+4. Explain time and space complexity.
+5. Generate at least five test cases with expected outputs.
+6. Compare the solutions based on correctness, efficiency,
+   readability, and maintainability.
 
-Do not invent test execution results. Explain the expected results and mention any assumptions.
+Do not invent test execution results. Explain the expected
+results and mention any assumptions.
 
 7. PROGRAM IMPLEMENTATION
-A. PYTHON PROGRAM
+A. Python Program
 python
 def largest_digit(n):
     n = abs(n)
@@ -82,6 +86,10 @@ def largest_digit(n):
 num = int(input())
 print("The largest digit is", largest_digit(num))
 
+
+Sample Output:
+
+text
 
 
 # Result: The corresponding Prompt is executed successfully.
