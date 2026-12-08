@@ -213,28 +213,35 @@ All three implementations process each digit once and use a constant number of v
 
 # UNIT TESTING
 
-Test Case	Input	Expected Output
-1	987465	9
-2	12345	5
-3	1111	1
-4	90807	9
-5	0	0
-6	56789	9
-These are expected results derived from the algorithm. They should be confirmed by executing the programs.
+| Test Case | Input | Expected Output |
+|---|---|---|
+| 1 | 987465 | 9 |
+| 2 | 12345 | 5 |
+| 3 | 1111 | 1 |
+| 4 | 90807 | 9 |
+| 5 | 0 | 0 |
+| 6 | 56789 | 9 |
+
+
 
 The implementations support zero. Python and Java handle negative inputs by taking the absolute value, subject to Java's minimum long edge case.
 
 # COMPARISON OF AI TOOLS
 
-Evaluation Criterion	ChatGPT	Google Gemini
-Code Generation	Generates implementations in multiple languages	Can generate alternative implementations
-Bug Detection	Can identify logic errors and edge cases	Can review logic and suggest corrections
-Optimization	Explains efficient algorithms	Can suggest alternative approaches
-Complexity Analysis	Explains time and space complexity	Can provide complexity analysis
-Unit Testing	Can generate test cases	Can generate test cases
-Observation:
+## 12. COMPARISON OF AI TOOLS
+
+| Evaluation Criterion | ChatGPT | Google Gemini |
+|---|---|---|
+| Code Generation | Generates implementations in multiple languages | Can generate alternative implementations |
+| Bug Detection | Can identify logic errors and edge cases | Can review logic and suggest corrections |
+| Optimization | Explains efficient algorithms | Can suggest alternative approaches |
+| Complexity Analysis | Explains time and space complexity | Can provide complexity analysis |
+| Unit Testing | Can generate test cases | Can generate test cases |
+
+**Observation:**
 
 This is a qualitative comparison of the tools' capabilities, not a measured head-to-head benchmark. Both tools may produce incorrect code, so their outputs must be compiled, executed, and verified.
+
 
 # MANUAL CODING VS AI-ASSISTED CODING
 
